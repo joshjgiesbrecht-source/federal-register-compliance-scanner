@@ -34,6 +34,9 @@ from .normalizer import (
 )
 
 DEFAULT_STATE_FILE = "delta_state.json"
+# Named key-value store so delta state survives across Actor runs (the default
+# key-value store is created fresh for every run).
+APIFY_STATE_STORE_NAME = "federal-register-compliance-scanner-state"
 
 
 def scan_records(
@@ -134,12 +137,21 @@ async def _run_apify_mode() -> None:
         raw_input = await Actor.get_input() or {}
         records, summary, cfg = scan_records(raw_input)
         prior_state = None
+        state_store = None
         if cfg.enable_delta_tracking:
-            prior_state = await Actor.get_value(APIFY_STATE_KEY)
+            state_store = await Actor.open_key_value_store(name=APIFY_STATE_STORE_NAME)
+            prior_state = await state_store.get_value(APIFY_STATE_KEY)
+            if prior_state is None:
+                # Fall back to state left in this run's default store (older builds).
+                prior_state = await Actor.get_value(APIFY_STATE_KEY)
         emitted, summary, new_state = finalize_records(records, summary, cfg, prior_state)
         if emitted:
             await Actor.push_data(emitted)
         if new_state is not None:
+            if state_store is None:
+                state_store = await Actor.open_key_value_store(name=APIFY_STATE_STORE_NAME)
+            await state_store.set_value(APIFY_STATE_KEY, new_state)
+            # Mirror into the run's default store for easy inspection in Console.
             await Actor.set_value(APIFY_STATE_KEY, new_state)
         await Actor.set_value("OUTPUT_SUMMARY", summary)
         await Actor.set_value(

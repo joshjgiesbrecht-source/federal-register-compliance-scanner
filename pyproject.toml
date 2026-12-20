@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "federal-register-compliance-scanner"
-version = "0.2.0"
+version = "0.2.1"
 description = "US Federal Register compliance monitor: delta tracking, deadline urgency tiers, Markdown and Slack digests, and a stdio MCP server."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -21,7 +21,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-apify = ["apify>=2.0.0,<3.0.0"]
+apify = ["apify>=4.0.0,<5.0.0"]
 
 [project.scripts]
 federal-register-compliance-scanner = "src.main:main"

@@ -28,7 +28,7 @@
       "title": "Document Types",
       "type": "array",
       "description": "Federal Register document types to include: RULE (Final Rule), PRORULE (Proposed Rule), NOTICE (Notice), PRESDOCU (Presidential Document).",
-      "editor": "stringList",
+      "editor": "select",
       "default": [
         "RULE",
         "PRORULE"
