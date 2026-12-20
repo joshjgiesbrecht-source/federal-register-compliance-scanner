@@ -1,0 +1,182 @@
+{
+  "name": "Critical Comment-Deadline Alert (Federal Register)",
+  "flow": [
+    {
+      "id": 1,
+      "module": "placeholder:placeholder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {},
+      "metadata": {
+        "designer": {
+          "x": 0,
+          "y": 0,
+          "name": "Scheduled trigger (set schedule: daily)"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "module": "http:MakeRequest",
+      "version": 4,
+      "parameters": {
+        "handleErrors": false,
+        "useNewZLibDeCompress": true
+      },
+      "mapper": {
+        "url": "https://api.apify.com/v2/acts/YOUR_APIFY_USERNAME~federal-register-compliance-scanner/run-sync-get-dataset-items",
+        "method": "post",
+        "headers": [
+          {
+            "name": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "name": "Authorization",
+            "value": "Bearer YOUR_APIFY_TOKEN"
+          }
+        ],
+        "qs": [],
+        "bodyType": "raw",
+        "contentType": "application/json",
+        "data": "{\"documentTypes\":[\"RULE\",\"PRORULE\",\"NOTICE\"],\"lookbackDays\":60,\"maxResults\":300,\"enableDeltaTracking\":true,\"urgencyTiers\":[\"critical\"]}",
+        "parseResponse": true,
+        "timeout": "120",
+        "shareCookies": false,
+        "ca": "",
+        "rejectUnauthorized": true,
+        "followRedirect": true,
+        "followAllRedirects": false,
+        "serializeUrl": false
+      },
+      "metadata": {
+        "designer": {
+          "x": 300,
+          "y": 0,
+          "name": "Run Apify Actor (urgency_tier = critical)"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "module": "builtin:BasicFeeder",
+      "version": 1,
+      "parameters": {},
+      "mapper": {
+        "array": "{{2.data}}"
+      },
+      "metadata": {
+        "designer": {
+          "x": 600,
+          "y": 0,
+          "name": "Iterate dataset items"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "module": "builtin:BasicRouter",
+      "version": 1,
+      "mapper": null,
+      "metadata": {
+        "designer": {
+          "x": 900,
+          "y": 0
+        }
+      },
+      "routes": [
+        {
+          "flow": [
+            {
+              "id": 5,
+              "module": "http:MakeRequest",
+              "version": 4,
+              "parameters": {
+                "handleErrors": false,
+                "useNewZLibDeCompress": true
+              },
+              "mapper": {
+                "url": "https://hooks.slack.com/services/REPLACE/WITH/YOUR_WEBHOOK",
+                "method": "post",
+                "headers": [
+                  {
+                    "name": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "qs": [],
+                "bodyType": "raw",
+                "contentType": "application/json",
+                "data": "{\"text\": \":rotating_light: CRITICAL Federal Register deadline ({{3.days_until_next_deadline}}d): <{{3.html_url}}|{{3.title}}> | {{join(3.agency_names; \\\", \\\")}} | CFR: {{join(3.cfr_citations; \\\", \\\")}} | Docket: {{join(3.docket_ids; \\\", \\\")}} | delta: {{3.delta_status}}\"}",
+                "parseResponse": false,
+                "timeout": "",
+                "shareCookies": false,
+                "ca": "",
+                "rejectUnauthorized": true,
+                "followRedirect": true,
+                "followAllRedirects": false,
+                "serializeUrl": false
+              },
+              "filter": {
+                "name": "urgency_tier == critical AND not baseline",
+                "conditions": [
+                  [
+                    {
+                      "a": "{{3.urgency_tier}}",
+                      "b": "critical",
+                      "o": "text:equal"
+                    },
+                    {
+                      "a": "{{3.delta_status}}",
+                      "b": "baseline",
+                      "o": "text:notequal"
+                    }
+                  ]
+                ]
+              },
+              "metadata": {
+                "designer": {
+                  "x": 1200,
+                  "y": 0,
+                  "name": "Slack critical deadline alert"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "instant": false,
+    "version": 1,
+    "scenario": {
+      "roundtrips": 1,
+      "maxErrors": 3,
+      "autoCommit": true,
+      "autoCommitTriggerLast": true,
+      "sequential": false,
+      "slots": null,
+      "confidential": false,
+      "dataloss": false,
+      "dlq": false,
+      "freshVariables": false
+    },
+    "designer": {
+      "orphans": []
+    },
+    "zone": "us1.make.com",
+    "notes": [
+      {
+        "moduleId": 1,
+        "content": "Replace module 1 with Make's 'Schedule' scenario trigger (daily). Placeholder used so the blueprint stays dependency-free.",
+        "isFilterNote": false
+      },
+      {
+        "moduleId": 2,
+        "content": "Replace YOUR_APIFY_USERNAME and YOUR_APIFY_TOKEN after the actor is published. Or use the Apify 'Run Actor and list dataset items' app module.",
+        "isFilterNote": false
+      }
+    ]
+  }
+}

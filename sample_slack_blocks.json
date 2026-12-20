@@ -1,0 +1,53 @@
+{
+  "text": "Federal Register Compliance Digest: 40 record(s) - 1 critical, 13 soon, 26 watch",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "Federal Register Compliance Digest",
+        "emoji": true
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*40 record(s)* in this digest (API matches: 138)\n:rotating_light: Critical: *1*   :hourglass_flowing_sand: Soon: *13*   :eyes: Watch: *26*\nDelta: new 40"
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:rotating_light: CRITICAL - deadline within 7 days* (1)\n• <https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and|Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System>\n   Health and Human Services Department, Food and Drug Administration | effective 2026-12-21 (2d) | CFR: 21 CFR 864 | Docket: Docket No. FDA-2026-N-14788 | new"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:hourglass_flowing_sand: SOON - deadline in 8-30 days* (13)\n• <https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified|Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)>\n   Consumer Financial Protection Bureau | effective 2027-01-01 (13d) | CFR: 12 CFR 1026 | Docket: - | new\n• <https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures|Fair Credit Reporting Act Disclosures>\n   Consumer Financial Protection Bureau | effective 2027-01-01 (13d) | CFR: 12 CFR 1022 | Docket: - | new\n• <https://www.federalregister.gov/documents/2026/12/09/2026-24976/petition-for-rulemaking-of-matheus-garcia-pereira|Petition for Rulemaking of Matheus Garcia Pereira>\n   Federal Trade Commission | comments close 2027-01-08 (20d) | CFR: 16 CFR 1 | Docket: File No. R707004 | new\n• <https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration|Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements>\n   Environmental Protection Agency | effective 2027-01-08 (20d) | CFR: 40 CFR 84 | Docket: EPA-HQ-OAR-2026-2905, FRL-13327-02-OAR | new\n• <https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period|Substances Generally Recognized as Safe; Extension of Comment Period>\n   Health and Human Services Department, Food and Drug Administration | comments close 2027-01-08 (20d) | CFR: 21 CFR 170, 21 CFR 570 | Docket: Docket No. FDA-2025-N-3262 | new\n_...and 8 more._"
+      }
+    },
+    {
+      "type": "section",
+      "text": {
+        "type": "mrkdwn",
+        "text": "*:eyes: WATCH - later (>30 days) or no upcoming deadline* (26)\nPartial Approval and Partial Disapproval of Air Quality State Implementation Pl…; Interstate Transport Plan Review for the 2015 Ozone NAAQS; Nebraska: Approval of State Coal Combustion Residuals Permit Program ..."
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "Generated 2026-12-19 | Source: federalregister.gov API v1 | Urgency = nearest upcoming (today or later) comment-close or effective date: critical 0-7 days, soon 8-30 days, watch >30 days or no upcoming deadline. Past/closed deadlines never count as critical."
+        }
+      ]
+    }
+  ]
+}

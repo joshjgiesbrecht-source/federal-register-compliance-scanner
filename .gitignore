@@ -1,0 +1,33 @@
+# Python caches / build
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Virtualenvs / secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Local run state and scratch outputs
+.local/
+delta_state.json
+*.tmp
+
+# Apify local storage
+apify_storage/
+storage/
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db

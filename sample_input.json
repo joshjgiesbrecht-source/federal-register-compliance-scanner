@@ -1,0 +1,22 @@
+{
+  "query": "",
+  "agencies": [
+    "securities-and-exchange-commission",
+    "food-and-drug-administration",
+    "environmental-protection-agency",
+    "federal-trade-commission",
+    "consumer-financial-protection-bureau"
+  ],
+  "documentTypes": [
+    "RULE",
+    "PRORULE"
+  ],
+  "lookbackDays": 60,
+  "significantOnly": false,
+  "openForCommentOnly": false,
+  "maxResults": 40,
+  "order": "newest",
+  "enableDeltaTracking": true,
+  "baselineMode": false,
+  "urgencyTiers": []
+}

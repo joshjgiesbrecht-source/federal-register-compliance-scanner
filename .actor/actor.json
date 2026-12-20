@@ -1,0 +1,51 @@
+{
+  "actorSpecification": 1,
+  "name": "federal-register-compliance-scanner",
+  "title": "US Federal Register Regulatory Compliance & Horizon Scanner",
+  "description": "Monitors US Federal Register rules, proposed rules, notices, and presidential documents with CFR citations, deadline countdowns, urgency tiers (critical/soon/watch), cross-run delta tracking (new/changed only), and ready-to-use Markdown + Slack Block Kit digests. Official public-domain Federal Register API (no API key or login required).",
+  "version": "0.2",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "Federal Register Compliance Records",
+      "views": {
+        "overview": {
+          "title": "Compliance Horizon Overview",
+          "transformation": {
+            "fields": [
+              "urgency_tier",
+              "compliance_priority",
+              "publication_date",
+              "document_number",
+              "document_type",
+              "agency_names",
+              "title",
+              "cfr_citations",
+              "comment_window_status",
+              "comments_close_on",
+              "days_until_comment_close",
+              "effective_on",
+              "days_until_effective_date",
+              "significant",
+              "html_url",
+              "delta_status",
+              "changed_fields"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    },
+    "keyValueStore": {
+      "description": "DELTA_STATE holds cross-run delta tracking state; OUTPUT_SUMMARY, DIGEST_MARKDOWN and SLACK_BLOCKS hold run outputs."
+    }
+  }
+}

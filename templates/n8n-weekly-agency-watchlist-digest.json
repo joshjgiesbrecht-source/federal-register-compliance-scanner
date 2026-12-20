@@ -1,0 +1,231 @@
+{
+  "name": "Weekly Agency Watchlist → Federal Register Digest",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "a1-schedule",
+      "name": "Weekly Schedule (Mon 08:00)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/YOUR_APIFY_USERNAME~federal-register-compliance-scanner/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"agencies\": [\n    \"securities-and-exchange-commission\",\n    \"food-and-drug-administration\",\n    \"environmental-protection-agency\"\n  ],\n  \"documentTypes\": [\n    \"RULE\",\n    \"PRORULE\"\n  ],\n  \"lookbackDays\": 14,\n  \"maxResults\": 200,\n  \"enableDeltaTracking\": true,\n  \"baselineMode\": false\n}",
+        "options": {
+          "timeout": 120000
+        }
+      },
+      "id": "a2-apify",
+      "name": "Run Apify Actor (new/changed only)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        300
+      ],
+      "notes": "Replace YOUR_APIFY_USERNAME after the actor is published. Store your Apify token in an n8n Header Auth credential (Authorization: Bearer <token>). Delta state persists in the actor's default key-value store (DELTA_STATE) across runs."
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.delta_status }}",
+              "rightValue": "baseline",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a3-filter",
+      "name": "Drop Baseline Records",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Build one Markdown digest + one Slack payload from all new/changed records.\nconst items = $input.all().map(i => i.json);\nconst tiers = ['critical', 'soon', 'watch'];\nconst lines = ['# Weekly Federal Register Agency Watchlist', ''];\nconst blocks = [\n  { type: 'header', text: { type: 'plain_text', text: 'Weekly Federal Register Agency Watchlist' } },\n];\nfor (const t of tiers) {\n  const group = items.filter(r => r.urgency_tier === t);\n  lines.push(`## ${t.toUpperCase()} (${group.length})`);\n  const section = [`*${t.toUpperCase()}* (${group.length})`];\n  for (const r of group.slice(0, 15)) {\n    const days = r.days_until_next_deadline;\n    const dl = r.next_deadline_type ? `${r.next_deadline_type === 'comment_close' ? 'comments close' : 'effective'} in ${days}d` : 'no upcoming deadline';\n    const cfr = (r.cfr_citations || []).join(', ') || '-';\n    lines.push(`- [${r.title}](${r.html_url}) - ${(r.agency_names || []).join(', ')} | ${dl} | CFR: ${cfr} | ${r.delta_status}`);\n    if (group.indexOf(r) < 5) section.push(`• <${r.html_url}|${String(r.title).slice(0, 200)}> - ${dl} | CFR: ${cfr}`);\n  }\n  lines.push('');\n  if (group.length) blocks.push({ type: 'section', text: { type: 'mrkdwn', text: section.join('\\n').slice(0, 3000) } });\n}\nif (!items.length) lines.push('_No new or changed Federal Register items this week._');\nblocks.push({ type: 'context', elements: [{ type: 'mrkdwn', text: `Generated ${new Date().toISOString().slice(0, 10)} | Source: federalregister.gov` }] });\nreturn [{ json: { record_count: items.length, markdown: lines.join('\\n'), slack_payload: { text: `Weekly Federal Register digest: ${items.length} new/changed item(s)`, blocks: blocks.slice(0, 50) } } }];"
+      },
+      "id": "a4-format",
+      "name": "Format Markdown + Slack Digest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://hooks.slack.com/services/REPLACE/WITH/YOUR_WEBHOOK",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.slack_payload) }}",
+        "options": {}
+      },
+      "id": "a5-slack",
+      "name": "Post to Slack (Incoming Webhook)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        980,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "toText",
+        "sourceProperty": "markdown",
+        "options": {
+          "fileName": "federal-register-weekly-digest.md"
+        }
+      },
+      "id": "a6-file",
+      "name": "Markdown → File",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        980,
+        420
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "compliance@example.com",
+        "subject": "Weekly Federal Register Agency Watchlist Digest",
+        "emailType": "text",
+        "message": "={{ $json.markdown || 'See attached digest.' }}",
+        "options": {
+          "attachments": "data"
+        }
+      },
+      "id": "a7-email",
+      "name": "Email Markdown Digest",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1220,
+        420
+      ],
+      "notes": "Requires n8n SMTP credentials. Replace recipient."
+    }
+  ],
+  "connections": {
+    "Weekly Schedule (Mon 08:00)": {
+      "main": [
+        [
+          {
+            "node": "Run Apify Actor (new/changed only)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Apify Actor (new/changed only)": {
+      "main": [
+        [
+          {
+            "node": "Drop Baseline Records",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Drop Baseline Records": {
+      "main": [
+        [
+          {
+            "node": "Format Markdown + Slack Digest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Format Markdown + Slack Digest": {
+      "main": [
+        [
+          {
+            "node": "Post to Slack (Incoming Webhook)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Markdown → File",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Markdown → File": {
+      "main": [
+        [
+          {
+            "node": "Email Markdown Digest",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateId": "federal-register-weekly-agency-watchlist-digest",
+    "note": "Template; placeholders must be replaced before use."
+  }
+}

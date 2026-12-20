@@ -1,0 +1,140 @@
+{
+  "title": "US Federal Register Compliance Scanner Input",
+  "description": "Filter US Federal Register rules, proposed rules, notices, and presidential documents by keyword, agency, CFR title/part, date window, significance, and open public comment deadlines.",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search Keyword / Phrase",
+      "type": "string",
+      "description": "Optional full-text search query (e.g. 'cybersecurity', 'artificial intelligence', 'PFAS', 'medical device'). Leave blank to scan all recent filings matching your filters.",
+      "editor": "textfield",
+      "prefill": ""
+    },
+    "agencies": {
+      "title": "Federal Agency Slugs",
+      "type": "array",
+      "description": "Optional list of Federal Register agency slugs (e.g. 'securities-and-exchange-commission', 'food-and-drug-administration', 'environmental-protection-agency', 'consumer-financial-protection-bureau', 'federal-trade-commission', 'federal-communications-commission').",
+      "editor": "stringList",
+      "default": [],
+      "prefill": [
+        "securities-and-exchange-commission",
+        "food-and-drug-administration",
+        "environmental-protection-agency",
+        "federal-trade-commission"
+      ]
+    },
+    "documentTypes": {
+      "title": "Document Types",
+      "type": "array",
+      "description": "Federal Register document types to include: RULE (Final Rule), PRORULE (Proposed Rule), NOTICE (Notice), PRESDOCU (Presidential Document).",
+      "editor": "stringList",
+      "default": [
+        "RULE",
+        "PRORULE"
+      ],
+      "items": {
+        "type": "string",
+        "enum": [
+          "RULE",
+          "PRORULE",
+          "NOTICE",
+          "PRESDOCU"
+        ]
+      }
+    },
+    "cfrTitle": {
+      "title": "CFR Title Number",
+      "type": "integer",
+      "description": "Optional Code of Federal Regulations title number (1-50), e.g. 17 (SEC/CFTC), 21 (FDA), 40 (EPA), 45 (HHS/HIPAA).",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "cfrPart": {
+      "title": "CFR Part Number",
+      "type": "string",
+      "description": "Optional CFR part number (requires cfrTitle), e.g. '240' for 17 CFR Part 240.",
+      "editor": "textfield"
+    },
+    "lookbackDays": {
+      "title": "Lookback Window (Days)",
+      "type": "integer",
+      "description": "Number of days back from today to scan if publishedFrom is not explicitly set. Ideal for scheduled daily (1-3) or weekly (7) compliance monitoring.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 3650
+    },
+    "publishedFrom": {
+      "title": "Published From (YYYY-MM-DD)",
+      "type": "string",
+      "description": "Optional explicit start publication date (ISO YYYY-MM-DD). Overrides lookbackDays when provided.",
+      "editor": "textfield"
+    },
+    "publishedTo": {
+      "title": "Published To (YYYY-MM-DD)",
+      "type": "string",
+      "description": "Optional explicit end publication date (ISO YYYY-MM-DD).",
+      "editor": "textfield"
+    },
+    "significantOnly": {
+      "title": "Significant / Major Rules Only",
+      "type": "boolean",
+      "description": "If true, return only rules flagged as 'significant' under Executive Order 12866.",
+      "default": false
+    },
+    "openForCommentOnly": {
+      "title": "Open Public Comment Period Only",
+      "type": "boolean",
+      "description": "If true, keep only documents whose public comment deadline (comments_close_on) is today or in the future.",
+      "default": false
+    },
+    "maxResults": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum number of normalized records to return (1-1000). Keeps runs fast and predictable.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "order": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sort order returned by the Federal Register API.",
+      "editor": "select",
+      "enum": [
+        "newest",
+        "oldest",
+        "relevance"
+      ],
+      "default": "newest"
+    },
+    "urgencyTiers": {
+      "title": "Urgency Tiers Filter",
+      "type": "array",
+      "description": "Optional: keep only records in these urgency tiers. critical = nearest upcoming comment-close/effective date in 0-7 days; soon = 8-30 days; watch = >30 days or no upcoming deadline (past deadlines never count as critical).",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "critical",
+          "soon",
+          "watch"
+        ]
+      },
+      "default": []
+    },
+    "enableDeltaTracking": {
+      "title": "Enable Delta Tracking (new/changed only)",
+      "type": "boolean",
+      "description": "If true, compare against the previous run's state (local --state-file, or Apify key-value store key DELTA_STATE) and emit only NEW or CHANGED documents, annotated with delta_status and changed_fields.",
+      "default": false
+    },
+    "baselineMode": {
+      "title": "Baseline Mode (seed state)",
+      "type": "boolean",
+      "description": "Requires enableDeltaTracking. Seeds/updates the delta state and marks all emitted records delta_status='baseline' (no alert flood). Later scheduled runs then emit only new/changed items.",
+      "default": false
+    }
+  },
+  "required": []
+}

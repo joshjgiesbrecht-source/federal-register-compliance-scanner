@@ -1,0 +1,2250 @@
+[
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 93,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25972",
+    "citation": "91 FR 84430",
+    "publication_date": "2026-12-21",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 54",
+      "21 CFR 312",
+      "21 CFR 314"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "54",
+        "chapter": null
+      },
+      {
+        "title": 21,
+        "part": "312",
+        "chapter": null
+      },
+      {
+        "title": 21,
+        "part": "314",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-03-22",
+    "days_until_comment_close": 93,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "Either electronic or written comments on the proposed rule must be submitted by March 22, 2027. Submit written comments (including recommendations) on the collection of information under the Paperwork Reduction Act of 1995 by March 22, 2027.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14105"
+    ],
+    "regulation_id_numbers": [
+      "0910-AJ13"
+    ],
+    "topics": [
+      "Biologics",
+      "Drugs",
+      "Investigations",
+      "Medical devices",
+      "Medical research",
+      "Reporting and recordkeeping requirements",
+      "Safety"
+    ],
+    "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those investigations.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25972.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/21/2026-25972.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "critical",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 2,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25943",
+    "citation": "91 FR 83968",
+    "publication_date": "2026-12-21",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 864"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "864",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-21",
+    "days_until_effective_date": 2,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 21, 2026. The classification was applicable on February 28, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14788"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Blood",
+      "Medical devices",
+      "Packaging and containers"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25943.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/21/2026-25943.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25879",
+    "citation": "91 FR 84019",
+    "publication_date": "2026-12-21",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Filing of Food Additive Petition From Clean Works, Inc.; Hydroxyl Radicals as an Antimicrobial Agent",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 173"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "173",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Notification of petition.",
+    "dates_text": "The food additive petition was filed on December 2, 2026.",
+    "docket_ids": [
+      "Docket No. FDA-2026-F-15346"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Clean Works, Inc., proposing that we amend our food additive regulations to provide for the safe use of hydroxyl radicals produced in situ from the degradation of hydrogen peroxide and ozone in the presence of ultraviolet-C (UV-C) radiation, intended as an antimicrobial agent on leafy greens, berries, eggs, and poultry.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25879/filing-of-food-additive-petition-from-clean-works-inc-hydroxyl-radicals-as-an-antimicrobial-agent",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-21/pdf/2026-25879.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/21/2026-25879.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25823",
+    "citation": "91 FR 83765",
+    "publication_date": "2026-12-18",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 261"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "261",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-18",
+    "days_until_effective_date": -1,
+    "action": "Final rule.",
+    "dates_text": "The rule is effective December 18, 2026.",
+    "docket_ids": [
+      "EPA-R06-RCRA-2026-2641",
+      "FRL-13174-02-R6"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Environmental protection",
+      "Hazardous waste",
+      "Recycling",
+      "Reporting and recordkeeping requirements"
+    ],
+    "abstract": "The Environmental Protection Agency (EPA) is granting a petition submitted by WRB Refining in Borger, Texas to exclude (or \"delist\") up to 700 cubic yards of F037 (petroleum refinery sludge) solids to be removed from their stormwater storage tanks annually for a continuous delisting. This determination is based on information the petitioner provided to the Agency, completion of sampling, and risk assessment using the Delisting Risk Assessment Software (DRAS). After careful analysis of the petition and evaluation of comments submitted by the public, the EPA has concluded that the petitioned waste is not a hazardous waste when disposed of in Subtitle D landfill. This exclusion applies to the stormwater solids generated at the WRB Refining Borger, Texas facility. Accordingly, this final rule excludes the petitioned waste from the requirements of hazardous waste regulations under the Resource Conservation and Recovery Act (RCRA) when disposed of in a Subtitle D landfill and imposes testing conditions to ensure that the future-generated waste remains qualified for delisting.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25823/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25823.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/18/2026-25823.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "watch",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 31,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25784",
+    "citation": "91 FR 83742",
+    "publication_date": "2026-12-18",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Interstate Transport Plan Review for the 2015 Ozone NAAQS",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": true,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-01-19",
+    "days_until_effective_date": 31,
+    "action": "Final rule.",
+    "dates_text": "This final rule is effective on January 19, 2027.",
+    "docket_ids": [
+      "EPA-HQ-OAR-2025-0192",
+      "FRL-12716-02-OAR"
+    ],
+    "regulation_id_numbers": [
+      "2060-AW63"
+    ],
+    "topics": [
+      "Administrative practice and procedure",
+      "Air pollution control",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Nitrogen oxides",
+      "Ozone",
+      "Particulate matter"
+    ],
+    "abstract": "Pursuant to the Clean Air Act (CAA), the U.S. Environmental Protection Agency (EPA) is approving State Implementation Plan (SIP) submissions regarding interstate transport for the 2015 8-hour ozone National Ambient Air Quality Standards (NAAQS) from Alabama, Arizona, Kentucky, Minnesota, Mississippi, Nevada, New Mexico, and Tennessee. This action also withdraws previously proposed error-correction actions related to interstate transport obligations for Iowa and Kansas and SIP disapproval actions for Tennessee, New Mexico, and Arizona. The \"good neighbor\" or \"interstate transport\" provision requires that each SIP contain adequate provisions to prohibit emissions from within the State from significantly contributing to nonattainment or interfering with maintenance of the NAAQS in other States. This action resolves these 10 States' obligations to eliminate significant contribution to nonattainment or interference with maintenance of the 2015 8-hour ozone NAAQS in other States.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25784/interstate-transport-plan-review-for-the-2015-ozone-naaqs",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-18/pdf/2026-25784.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/18/2026-25784.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "C1-2026-23555",
+    "citation": "91 FR 83201",
+    "publication_date": "2026-12-17",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Executive Compensation Disclosure Reform",
+    "agency_names": [
+      "Securities and Exchange Commission"
+    ],
+    "agency_slugs": [
+      "securities-and-exchange-commission"
+    ],
+    "cfr_citations": [
+      "17 CFR 229",
+      "17 CFR 232",
+      "17 CFR 239",
+      "17 CFR 240",
+      "17 CFR 249",
+      "17 CFR 274"
+    ],
+    "cfr_references": [
+      {
+        "title": 17,
+        "part": "229",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "232",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "239",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "240",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "249",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "274",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "",
+    "dates_text": "",
+    "docket_ids": [
+      "Release Nos. 33-11455",
+      "34-106873",
+      "IC-36385",
+      "File No. S7-2026-39"
+    ],
+    "regulation_id_numbers": [
+      "3235-AN60"
+    ],
+    "topics": [],
+    "abstract": "",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/C1-2026-23555/executive-compensation-disclosure-reform",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/C1-2026-23555.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/C1-2026-23555.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 59,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25756",
+    "citation": "91 FR 83638",
+    "publication_date": "2026-12-17",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Short Position and Short Activity Reporting",
+    "agency_names": [
+      "Securities and Exchange Commission"
+    ],
+    "agency_slugs": [
+      "securities-and-exchange-commission"
+    ],
+    "cfr_citations": [
+      "17 CFR 240",
+      "17 CFR 249"
+    ],
+    "cfr_references": [
+      {
+        "title": 17,
+        "part": "240",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "249",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-16",
+    "days_until_comment_close": 59,
+    "effective_on": "2026-12-17",
+    "days_until_effective_date": -2,
+    "action": "Proposed rule.",
+    "dates_text": "This proposal was published in the Federal Register on December 17, 2026. Comments should be received on or before February 16, 2027.",
+    "docket_ids": [
+      "Release No. 34-107135",
+      "File No. S7-2026-43"
+    ],
+    "regulation_id_numbers": [
+      "3235-AN72"
+    ],
+    "topics": [
+      "Reporting and recordkeeping requirements",
+      "Securities"
+    ],
+    "abstract": "The Securities and Exchange Commission (the \"Commission\") is proposing to amend a rule and to rescind a related form, under the Securities Exchange Act of 1934 (\"Exchange Act\"), requiring institutional investment managers (\"Managers\") to report gross short position and activity information to the Commission. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdensome and that balances concerns about the risks of revealing trading strategies and the benefits of transparency and is therefore proposing to amend the rule. Accordingly, the proposed amendments would instead require that a national securities association registered with the Commission under Exchange Act section 15A(b) (\"registered national securities association\" or \"RNSA\") promulgate and implement rules to collect from member broker-dealers, twice each month, certain information about short positions in the accounts of Managers. The RNSA would also be required to publish, on an aggregated basis, the collected Manager- related data twice each month. In addition, the proposed amendments would require that the RNSA adopt rules regarding the format, manner, and timing of the data to be collected and published.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25756/short-position-and-short-activity-reporting",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25756.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25756.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 59,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25711",
+    "citation": "91 FR 83412",
+    "publication_date": "2026-12-17",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Broker-Dealer Financial Responsibility Rules as Applied to Tokenized Securities and Non-Security Crypto Assets",
+    "agency_names": [
+      "Securities and Exchange Commission"
+    ],
+    "agency_slugs": [
+      "securities-and-exchange-commission"
+    ],
+    "cfr_citations": [
+      "17 CFR 240",
+      "17 CFR 249"
+    ],
+    "cfr_references": [
+      {
+        "title": 17,
+        "part": "240",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "249",
+        "chapter": null
+      }
+    ],
+    "significant": true,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-16",
+    "days_until_comment_close": 59,
+    "effective_on": "2026-12-17",
+    "days_until_effective_date": -2,
+    "action": "Proposed rule.",
+    "dates_text": "This release was published in the Federal Register on December 17, 2026. Comments should be received on or before February 16, 2027.",
+    "docket_ids": [
+      "Release No. 34-107081",
+      "File No. S7-2026-41"
+    ],
+    "regulation_id_numbers": [
+      "3235-AN48"
+    ],
+    "topics": [
+      "Brokers",
+      "Reporting and recordkeeping requirements",
+      "Securities"
+    ],
+    "abstract": "The Securities and Exchange Commission (\"Commission\" or \"SEC\") proposes to amend the net capital, customer protection, books and records, reporting, notification, and securities count rules for broker-dealers under the Securities Exchange Act of 1934 (\"Exchange Act\"). The Commission is also proposing an additional customer protection rule for broker-dealers specific to non-security crypto assets. Together, these two parts of the proposal would include updates to the broker-dealer financial responsibility rules to account for their application to tokenized securities and non-security crypto assets. The Commission is also proposing amendments to the broker- dealer financial responsibility rules and forms to harmonize with other rules, make technical corrections, and provide clarifications.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25711/broker-dealer-financial-responsibility-rules-as-applied-to-tokenized-securities-and-non-security",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25711.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25711.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25691",
+    "citation": "91 FR 83196",
+    "publication_date": "2026-12-17",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program; Withdrawal",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 282"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "282",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-17",
+    "days_until_effective_date": -2,
+    "action": "Withdrawal of direct final rule.",
+    "dates_text": "Effective December 17, 2026, the EPA withdraws the direct final rule published at 91 FR 66652, on October 22, 2026.",
+    "docket_ids": [
+      "EPA-R09-UST-2025-0703",
+      "FRL-12910-03-R9"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Administrative practice and procedure",
+      "Environmental protection",
+      "Hazardous substances",
+      "Incorporation by reference",
+      "Petroleum",
+      "Reporting and recordkeeping requirements"
+    ],
+    "abstract": "Because the EPA received adverse comment, we are withdrawing the direct final rule titled, \"Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program,\" published on October 22, 2026.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25691/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25691.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25691.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 31,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25688",
+    "citation": "91 FR 83191",
+    "publication_date": "2026-12-17",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Partial Approval and Partial Disapproval of Air Quality State Implementation Plans; Arizona; Prevention of Significant Deterioration Infrastructure Requirements for the 2012 Fine Particulate Matter National Ambient Air Quality Standard",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-01-19",
+    "days_until_effective_date": 31,
+    "action": "Final rule.",
+    "dates_text": "The rule is effective on January 19, 2027.",
+    "docket_ids": [
+      "EPA-R09-OAR-2026-3797",
+      "FRL-13389-02-R9"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Air pollution control",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Nitrogen dioxide",
+      "Particulate matter",
+      "Reporting and recordkeeping requirements",
+      "Volatile organic compounds"
+    ],
+    "abstract": "The U.S. Environmental Protection Agency (EPA) is taking final action to partially approve and partially disapprove a revision to the Arizona State Implementation Plan (SIP) as meeting the requirements of the Clean Air Act (CAA) for the implementation, maintenance, and enforcement of the 2012 fine particulate matter (PM<INF>2.5</INF>) national ambient air quality standard (NAAQS or \"standards\"). The EPA is approving the portions of Arizona's submission addressing prevention of significant deterioration (PSD) requirements in the permitting jurisdictions of the Arizona Department of Environmental Quality (ADEQ), Maricopa County Air Quality Department (MCAQD), and Pinal County Air Quality Control District (PCAQCD). The EPA is disapproving the portions of the Arizona submission addressing PSD requirements in the Pima County Department of Environmental Quality (PDEQ) permitting jurisdiction.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25688/partial-approval-and-partial-disapproval-of-air-quality-state-implementation-plans-arizona",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25688.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25688.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25662",
+    "citation": "91 FR 83179",
+    "publication_date": "2026-12-17",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 862"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "862",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-17",
+    "days_until_effective_date": -2,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 17, 2026. The classification was applicable on April 29, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14470"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Medical devices"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms) into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the integrated continuous glucose monitoring system with sensor containing dexamethasone (or one of its ester forms). We are taking this action because we have determined that classifying the product into class II will provide a reasonable assurance of the safety and effectiveness of the product. We believe this action will also enhance patients' access to beneficial innovative products, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25662.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25662.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 59,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25636",
+    "citation": "91 FR 83205",
+    "publication_date": "2026-12-17",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Arizona: Approval of State Coal Combustion Residuals Permit Program",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 257"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "257",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-16",
+    "days_until_comment_close": 59,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Notice of availability; request for comment.",
+    "dates_text": "Comments due. Comments must be received on or before February 16, 2027. Public Hearing: EPA will hold an online public hearing on February 4, 2027. Please refer to the SUPPLEMENTARY INFORMATION section for additional information on the public hearing.",
+    "docket_ids": [
+      "EPA-HQ-OLEM-2026-4325",
+      "FRL 13448-01-OLEM"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "The Environmental Protection Agency (EPA or the Agency) is proposing to approve Arizona Coal Combustion Residuals (CCR) partial permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Arizona Department of Environmental Quality (ADEQ) EPA has preliminarily determined that Arizona's partial CCR permit program meets the standard for approval under RCRA. If approved, Arizona's CCR permit program will operate in lieu of the Federal CCR program, with the exception of the specific provisions noted below. EPA is seeking comment on this proposal during a 60-day public comment period and will be holding an online public hearing on EPA's preliminary approval of Arizona's partial CCR permit program.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25636/arizona-approval-of-state-coal-combustion-residuals-permit-program",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25636.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25636.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25628",
+    "citation": "91 FR 83183",
+    "publication_date": "2026-12-17",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 872"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "872",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-17",
+    "days_until_effective_date": -2,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 17, 2026. The classification was applicable on May 17, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14787"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Medical devices"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the dental image analyzer into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the dental image analyzer. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25628.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/17/2026-25628.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 27,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25625",
+    "citation": "91 FR 82988",
+    "publication_date": "2026-12-16",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Air Plan Approval; Kentucky; 2008 8-Hour Ozone NAAQS Second Maintenance Plan for the Kentucky Portion of the Cincinnati-Hamilton Area",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-15",
+    "days_until_comment_close": 27,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "Comments must be received on or before January 15, 2027.",
+    "docket_ids": [
+      "EPA-R04-OAR-2026-0893",
+      "FRL-13625-01-R4"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Air pollution control",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Nitrogen dioxide",
+      "Ozone",
+      "Volatile organic compounds"
+    ],
+    "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve a State Implementation Plan (SIP) revision submitted by the Commonwealth of Kentucky, through the Kentucky Energy and Environment Cabinet (Cabinet), on July 3, 2025. The revision contains a second maintenance plan for the Kentucky portion of the tri-State Cincinnati- Hamilton, Ohio-Kentucky-Indiana 2008 8-hour ozone maintenance area (hereinafter referred to as the tri-State Cincinnati-Hamilton Area). The Kentucky portion of the tri-State Cincinnati-Hamilton Area is composed of Boone, Campbell, and Kenton Counties in Kentucky (hereinafter referred to as Northern Kentucky Area or Area). The maintenance plan demonstrates that the tri-State Cincinnati-Hamilton Area will continue to maintain the 2008 ozone National Ambient Air Quality Standard (NAAQS or standard) through the end of the maintenance period in 2037. The EPA is proposing to approve the Commonwealth's plan for maintaining attainment of the 2008 8-hour ozone standard in the tri-State Cincinnati-Hamilton Area, including the motor vehicle emission budgets (budgets) for nitrogen oxides (NO<INF>X</INF>) and volatile organic compounds (VOC) for the year 2037 for the Northern Kentucky Area, and incorporate it into the SIP because the Commonwealth has demonstrated that it is consistent with the Clean Air Act (CAA or Act). The EPA is also notifying the public of the status of the EPA's adequacy determination for the 2037 NO<INF>X</INF> and VOC budgets for the Northern Kentucky Area.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25625/air-plan-approval-kentucky-2008-8-hour-ozone-naaqs-second-maintenance-plan-for-the-kentucky-portion",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25625.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25625.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 59,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25606",
+    "citation": "91 FR 83094",
+    "publication_date": "2026-12-16",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Reporting of Securities Loans",
+    "agency_names": [
+      "Securities and Exchange Commission"
+    ],
+    "agency_slugs": [
+      "securities-and-exchange-commission"
+    ],
+    "cfr_citations": [
+      "17 CFR 240"
+    ],
+    "cfr_references": [
+      {
+        "title": 17,
+        "part": "240",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-16",
+    "days_until_comment_close": 59,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "This release was published in the Federal Register on December 16, 2026. Comments should be received on or before February 16, 2027.",
+    "docket_ids": [
+      "Release No. 34-107136",
+      "File No. S7-2026-44"
+    ],
+    "regulation_id_numbers": [
+      "3235-AN73"
+    ],
+    "topics": [
+      "Administrative practice and procedure",
+      "Reporting and recordkeeping requirements",
+      "Securities"
+    ],
+    "abstract": "The Securities and Exchange Commission (the \"Commission\") is proposing amendments to a rule, under the Securities Exchange Act of 1934 (\"Exchange Act\"), that governs certain information reporting and dissemination requirements concerning loans of securities and that was adopted pursuant to a statutory mandate. Upon further evaluation, the Commission believes that the statutory purpose for the rule can be achieved in a manner that is less burdensome and that better balances concerns about the risks of revealing trading strategies and the benefits of transparency and is therefore proposing to revise certain aspects of the rule. The proposed amendments would narrow the scope of: persons required to report covered securities loans and their reporting obligation; reportable securities that fall within the definition of covered securities loan with a phased-in approach for including these securities; types of securities loans covered by the rule; and covered securities loan data elements required to be reported. The proposed amendments would eliminate provisions related to reporting agents. The proposed amendments would also provide additional time for reporting and disseminating information about covered securities loans and limit the dissemination of securities loan data to aggregated loan statistics for each reportable security.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25606/reporting-of-securities-loans",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25606.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25606.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 27,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25556",
+    "citation": "91 FR 82976",
+    "publication_date": "2026-12-16",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Petition for Rulemaking of Joseph William Ramirez",
+    "agency_names": [
+      "Federal Trade Commission"
+    ],
+    "agency_slugs": [
+      "federal-trade-commission"
+    ],
+    "cfr_citations": [
+      "16 CFR 1"
+    ],
+    "cfr_references": [
+      {
+        "title": 16,
+        "part": "1",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-15",
+    "days_until_comment_close": 27,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Receipt of petition; request for comment.",
+    "dates_text": "Comments must identify the petition docket number and be filed by January 15, 2027.",
+    "docket_ids": [
+      "File No. R707006"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Joseph William Ramirez and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25556/petition-for-rulemaking-of-joseph-william-ramirez",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25556.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25556.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 27,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25555",
+    "citation": "91 FR 82977",
+    "publication_date": "2026-12-16",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Petition for Rulemaking of the Association of Home Appliance Manufacturers",
+    "agency_names": [
+      "Federal Trade Commission"
+    ],
+    "agency_slugs": [
+      "federal-trade-commission"
+    ],
+    "cfr_citations": [
+      "16 CFR 305"
+    ],
+    "cfr_references": [
+      {
+        "title": 16,
+        "part": "305",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-15",
+    "days_until_comment_close": 27,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Receipt of petition; request for comment.",
+    "dates_text": "Comments must identify the petition docket number and be filed by January 15, 2027.",
+    "docket_ids": [
+      "File No. R707005"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from the Association of Home Appliance Manufacturers and has published that petition online at https://www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25555/petition-for-rulemaking-of-the-association-of-home-appliance-manufacturers",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25555.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25555.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 27,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25554",
+    "citation": "91 FR 82976",
+    "publication_date": "2026-12-16",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Petition for Rulemaking of Stephen N.B. Jones, Jr.",
+    "agency_names": [
+      "Federal Trade Commission"
+    ],
+    "agency_slugs": [
+      "federal-trade-commission"
+    ],
+    "cfr_citations": [
+      "16 CFR 1"
+    ],
+    "cfr_references": [
+      {
+        "title": 16,
+        "part": "1",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-15",
+    "days_until_comment_close": 27,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Receipt of petition; request for comment.",
+    "dates_text": "Comments must identify the petition docket number and be filed by January 15, 2027.",
+    "docket_ids": [
+      "File No. R707003"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Stephen N.B. Jones, Jr., and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/16/2026-25554/petition-for-rulemaking-of-stephen-nb-jones-jr",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-16/pdf/2026-25554.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/16/2026-25554.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 59,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25439",
+    "citation": "91 FR 82916",
+    "publication_date": "2026-12-15",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Amendments to the Final Rule Regarding the List of Bulk Drug Substances That Can Be Used To Compound Drug Products in Accordance With Section 503A of the Federal Food, Drug, and Cosmetic Act",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 216"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "216",
+        "chapter": null
+      }
+    ],
+    "significant": false,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-16",
+    "days_until_comment_close": 59,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "Either electronic or written comments on the proposed rule must be submitted by February 16, 2027.",
+    "docket_ids": [
+      "Docket No. FDA-2018-N-4845"
+    ],
+    "regulation_id_numbers": [
+      "0910-AI70"
+    ],
+    "topics": [
+      "Drugs",
+      "Prescription drugs"
+    ],
+    "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is proposing to amend the list of bulk drug substances that can be used in compounding under section 503A of the Federal Food, Drug, and Cosmetic Act (FD&C Act) (the 503A Bulks List). Based on the results of FDA's scientific evaluations of information available at this time, and consultation with the Pharmacy Compounding Advisory Committee (PCAC) and the United States Pharmacopeia (USP) Convention, Incorporated, this proposed rule would add two substances to the 503A Bulks List, remove two substances, not include seventeen others, and make a technical amendment.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25439/amendments-to-the-final-rule-regarding-the-list-of-bulk-drug-substances-that-can-be-used-to-compound",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-15/pdf/2026-25439.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/15/2026-25439.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 55,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25395",
+    "citation": "91 FR 82466",
+    "publication_date": "2026-12-14",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Off-Channel Communications Safe Harbor for Investment Advisers, Broker-Dealers, Security-Based Swap Dealers, Major Security-Based Swap Participants, Municipal Advisors, and Nationally Recognized Statistical Rating Organizations; Investment Adviser Recordkeeping Rule",
+    "agency_names": [
+      "Securities and Exchange Commission"
+    ],
+    "agency_slugs": [
+      "securities-and-exchange-commission"
+    ],
+    "cfr_citations": [
+      "17 CFR 240",
+      "17 CFR 275"
+    ],
+    "cfr_references": [
+      {
+        "title": 17,
+        "part": "240",
+        "chapter": null
+      },
+      {
+        "title": 17,
+        "part": "275",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-12",
+    "days_until_comment_close": 55,
+    "effective_on": "2026-12-14",
+    "days_until_effective_date": -5,
+    "action": "Proposed rule.",
+    "dates_text": "This release was published in the Federal Register on December 14, 2026. Comments should be received on or before February 12, 2027.",
+    "docket_ids": [
+      "Release Nos. 34-107098",
+      "IA-7044",
+      "File No. S7-2026-42"
+    ],
+    "regulation_id_numbers": [
+      "3235-AN66"
+    ],
+    "topics": [
+      "Administrative practice and procedure",
+      "Brokers",
+      "Reporting and recordkeeping requirements",
+      "Securities"
+    ],
+    "abstract": "The Securities and Exchange Commission (the \"SEC\" or the \"Commission\") proposes amendments to the recordkeeping rules under the Investment Advisers Act of 1940 (the \"Advisers Act\") and the Securities Exchange Act of 1934 (the \"Exchange Act\"), which require the following entities to make and keep certain specified books and records: investment advisers that are registered or required to be registered with the Commission, broker-dealers, security-based swap dealers (\"SBSDs\"), major security-based swap participants (\"MSBSPs\"), municipal advisors, and nationally recognized statistical rating organizations (\"NRSROs\") (together, \"covered entities\"). Specifically, we propose amendments to the recordkeeping rules for covered entities to add a safe harbor for \"off-channel\" communications. In addition, we propose amendments to modernize the recordkeeping rule for investment advisers to address significant technological developments and changes to industry practice that have made complying with the requirement to retain certain written communications difficult and burdensome, enhance advisers' ability to leverage information retained electronically to satisfy their recordkeeping obligations, and facilitate more efficient and effective recordkeeping practices.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25395.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25395.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "watch",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 72,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25387",
+    "citation": "91 FR 82558",
+    "publication_date": "2026-12-14",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
+    "agency_names": [
+      "Consumer Financial Protection Bureau"
+    ],
+    "agency_slugs": [
+      "consumer-financial-protection-bureau"
+    ],
+    "cfr_citations": [
+      "12 CFR 1024"
+    ],
+    "cfr_references": [
+      {
+        "title": 12,
+        "part": "1024",
+        "chapter": null
+      }
+    ],
+    "significant": true,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-03-01",
+    "days_until_effective_date": 72,
+    "action": "Final rule.",
+    "dates_text": "This final rule is effective on March 1, 2027. However, the mandatory compliance date is December 13, 2027. For additional discussion of these dates, see part V below.",
+    "docket_ids": [
+      "Docket No. CFPB-2024-0024"
+    ],
+    "regulation_id_numbers": [
+      "3170-AB04"
+    ],
+    "topics": [
+      "Banks, banking",
+      "Condominiums",
+      "Consumer protection",
+      "Credit unions",
+      "Housing",
+      "Mortgage insurance",
+      "Mortgages",
+      "Reporting and recordkeeping requirements",
+      "Savings associations"
+    ],
+    "abstract": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25387.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25387.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 25,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25338",
+    "citation": "91 FR 82167",
+    "publication_date": "2026-12-14",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Air Plan Approval; Texas; Updates to Public Participation for Air Quality Permit Applications",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-13",
+    "days_until_comment_close": 25,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "Written comments must be received on or before January 13, 2027.",
+    "docket_ids": [
+      "EPA-R06-OAR-2026-3301",
+      "FRL-13698-01-R6"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Air pollution control",
+      "Carbon monoxide",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Lead",
+      "Nitrogen dioxide",
+      "Ozone",
+      "Particulate matter",
+      "Reporting and recordkeeping requirements",
+      "Sulfur oxides",
+      "Volatile organic compounds"
+    ],
+    "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is proposing to approve revisions to the Texas State Implementation Plan (SIP) submitted by the Texas Commission on Environmental Quality (TCEQ) on April 14, 2026, to update the public participation requirements for air quality permit applications.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25338/air-plan-approval-texas-updates-to-public-participation-for-air-quality-permit-applications",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25338.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25338.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 25,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25337",
+    "citation": "91 FR 82170",
+    "publication_date": "2026-12-14",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Air Plan Approval; Arkansas; Crittenden County Second 10-Year Maintenance Plan for the 2008 Ozone Standard",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-13",
+    "days_until_comment_close": 25,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "Written comments must be received on or before January 13, 2027.",
+    "docket_ids": [
+      "EPA-R06-OAR-2025-0681",
+      "FRL-13695-01-R6"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Air pollution control",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Nitrogen oxides",
+      "Ozone",
+      "Reporting and recordkeeping requirements",
+      "Volatile organic compounds"
+    ],
+    "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the U.S. Environmental Protection Agency (EPA) is proposing to approve revisions to the Arkansas State Implementation Plan (SIP). On June 10, 2025, the State of Arkansas, through the Arkansas Department of Energy and Environment (Arkansas E&E), submitted the State's plan for maintaining the 2008 ozone National Ambient Air Quality Standard (NAAQS or standard) through 2036 for the Arkansas portion of the tri-State Memphis, Tennessee-Mississippi-Arkansas 2008 ozone NAAQS nonattainment area (hereinafter referred to as the \"Memphis, TN-MS-AR Area\") and the Arkansas portion is hereinafter referred to as the \"Crittenden County Area\" or \"Area.\" The EPA is proposing to approve and incorporate this maintenance plan, including the 2036 motor vehicle emission budgets (budgets) for nitrogen oxides (NO<INF>X</INF>) and volatile organic compounds (VOCs) for the Crittenden County Area, into the SIP. The EPA is also initiating the adequacy process for these budgets.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25337/air-plan-approval-arkansas-crittenden-county-second-10-year-maintenance-plan-for-the-2008-ozone",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25337.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25337.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25328",
+    "citation": "91 FR 82160",
+    "publication_date": "2026-12-14",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements; Correction",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-16",
+    "days_until_effective_date": -3,
+    "action": "Final rule; correction.",
+    "dates_text": "Effective December 16, 2026.",
+    "docket_ids": [
+      "EPA-R04-OAR-2017-0359",
+      "EPA-R04-OAR-2024-0241",
+      "and EPA-R04-OAR-2025-0017",
+      "FRL-13063-03-R4"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "The Environmental Protection Agency (EPA or Agency) published a final rule in the Federal Register on November 16, 2026, titled \"Air Plan Partial Approval and Partial Conditional Approval; South Carolina; Minor Source Permit Program Revisions and Control of Oxides of Nitrogen and Source Testing Requirements.\" The document approved revisions to the South Carolina State Implementation Plan (SIP) revising South Carolina Department of Environmental Services (SC DES) air regulations concerning the State's source testing requirements and regulations prescribing minor source permit program requirements, including minor new source review requirements. The document also partially approved and partially conditionally approved regulations prescribing control requirements for certain stationary sources of nitrogen oxides. The EPA approved and conditionally approved those changes pursuant to the Clean Air Act. An error in the instructions amending the Code of Federal Regulations (CFR) in the document is identified and corrected in this action. This correction does not change any final action taken by the EPA in the November 16, 2026, final rule.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25328/air-plan-partial-approval-and-partial-conditional-approval-south-carolina-minor-source-permit",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25328.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25328.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 25,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25327",
+    "citation": "91 FR 82176",
+    "publication_date": "2026-12-14",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Air Plan Approval; Colorado; Carbon Monoxide Maintenance Plan Repeals and Approval of SIP Revisions",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-13",
+    "days_until_comment_close": 25,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule.",
+    "dates_text": "Written comments must be received on or before January 13, 2027.",
+    "docket_ids": [
+      "EPA-R08-OAR-2026-1453",
+      "FRL-13589-01-R8"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Air pollution control",
+      "Carbon monoxide",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Lead",
+      "Nitrogen dioxide",
+      "Ozone",
+      "Particulate matter",
+      "Reporting and recordkeeping requirements",
+      "Sulfur oxides",
+      "Volatile organic compounds"
+    ],
+    "abstract": "The U.S. Environmental Protection Agency (EPA) is proposing to approve revisions submitted on December 16, 2024, to the Colorado State Implementation Plan (SIP) that revise Colorado's Regulations 1 and 4. These revisions also remove carbon monoxide maintenance plans for five carbon monoxide maintenance areas: Colorado Springs, Denver-Boulder, Fort Collins, Greeley, and Longmont.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25327/air-plan-approval-colorado-carbon-monoxide-maintenance-plan-repeals-and-approval-of-sip-revisions",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25327.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/14/2026-25327.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25229",
+    "citation": "91 FR 81391",
+    "publication_date": "2026-12-11",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Use of Salt Substitutes To Reduce the Sodium Content in Standardized Foods; Confirmation of Effective Date",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 131",
+      "21 CFR 133"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "131",
+        "chapter": null
+      },
+      {
+        "title": 21,
+        "part": "133",
+        "chapter": null
+      }
+    ],
+    "significant": true,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-14",
+    "days_until_effective_date": -5,
+    "action": "Final rule; confirmation of effective date.",
+    "dates_text": "The effective date of December 14, 2026, for the amendments to the dairy standards of identity in the final rule published in the Federal Register of October 13, 2026 (91 FR 65040), is confirmed.",
+    "docket_ids": [
+      "Docket No. FDA-2022-N-2226"
+    ],
+    "regulation_id_numbers": [
+      "0910-AI72"
+    ],
+    "topics": [
+      "Dairy products",
+      "Food grades and standards",
+      "Food labeling",
+      "Incorporation by reference",
+      "Milk"
+    ],
+    "abstract": "The Food and Drug Administration (FDA or we) is confirming the effective date of December 14, 2026, for the amendments to the dairy standards of identity in the final rule that appeared in the Federal Register of October 13, 2026.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25229/use-of-salt-substitutes-to-reduce-the-sodium-content-in-standardized-foods-confirmation-of-effective",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25229.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/11/2026-25229.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "soon",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 23,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25189",
+    "citation": "91 FR 81398",
+    "publication_date": "2026-12-11",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Air Plan Approval; OR; Klamath Falls PM2.5 Redesignation to Attainment and Maintenance Plan",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 52",
+      "40 CFR 81"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "52",
+        "chapter": null
+      },
+      {
+        "title": 40,
+        "part": "81",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-01-11",
+    "days_until_effective_date": 23,
+    "action": "Final rule.",
+    "dates_text": "This action is effective on January 11, 2027.",
+    "docket_ids": [
+      "EPA-R10-OAR-2025-0052",
+      "FRL-12592-02-R10"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Air pollution control",
+      "Carbon monoxide",
+      "Environmental protection",
+      "Incorporation by reference",
+      "Intergovernmental relations",
+      "Lead",
+      "Nitrogen dioxide",
+      "Ozone",
+      "Particulate matter",
+      "Reporting and recordkeeping requirements",
+      "Sulfur oxides",
+      "Volatile organic compounds"
+    ],
+    "abstract": "The U.S. Environmental Protection Agency (EPA or the Agency) is approving an August 20, 2024 request by the Oregon Department of Environmental Quality (ODEQ) to revise the attainment plan for the Klamath Falls, Oregon, nonattainment area; redesignate the Klamath Falls nonattainment area to attainment for the 2006 24-hour fine particulate matter less than 2.5 [micro]m in diameter (PM<INF>2.5</INF>) National Ambient Air Quality Standard (NAAQS); and approve into the Oregon state implementation plan (SIP) a maintenance plan for the area that demonstrates continued attainment through 2037. The EPA is also approving the motor vehicle emission budgets for the area and approving updated State rules and the Klamath County Clean Air Ordinance, to be incorporated by reference. The EPA is taking this action pursuant to the Clean Air Act (CAA).",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/11/2026-25189/air-plan-approval-or-klamath-falls-pm25-redesignation-to-attainment-and-maintenance-plan",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-11/pdf/2026-25189.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/11/2026-25189.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "soon",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 13,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25165",
+    "citation": "91 FR 80837",
+    "publication_date": "2026-12-10",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Truth in Lending (Regulation Z) Annual Threshold Adjustments (Credit Cards, HOEPA, and Qualified Mortgages)",
+    "agency_names": [
+      "Consumer Financial Protection Bureau"
+    ],
+    "agency_slugs": [
+      "consumer-financial-protection-bureau"
+    ],
+    "cfr_citations": [
+      "12 CFR 1026"
+    ],
+    "cfr_references": [
+      {
+        "title": 12,
+        "part": "1026",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-01-01",
+    "days_until_effective_date": 13,
+    "action": "Final rule; official interpretation.",
+    "dates_text": "This final rule is effective January 1, 2027.",
+    "docket_ids": [],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Advertising",
+      "Banks, banking",
+      "Consumer protection",
+      "Credit",
+      "Credit unions",
+      "Mortgages",
+      "Reporting and recordkeeping requirements",
+      "Savings associations"
+    ],
+    "abstract": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending the regulation text and official interpretations for Regulation Z, which implements the Truth in Lending Act (TILA). The Bureau calculates the dollar amounts for provisions in Regulation Z annually; this final rule revises the amounts for provisions implementing TILA and its amendments, including the Home Ownership and Equity Protection Act of 1994 (HOEPA), and the Dodd-Frank Wall Street Reform and Consumer Protection Act (Dodd-Frank Act). The Bureau adjusts these amounts based on the annual percentage change of the Consumer Price Index (CPI) as of June 1, 2026. The Bureau is also making a non-substantive correction to a comment containing historical inflation adjustments in the official interpretations for Regulation Z to correct an error.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25165/truth-in-lending-regulation-z-annual-threshold-adjustments-credit-cards-hoepa-and-qualified",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25165.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/10/2026-25165.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "soon",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 13,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25161",
+    "citation": "91 FR 80835",
+    "publication_date": "2026-12-10",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Fair Credit Reporting Act Disclosures",
+    "agency_names": [
+      "Consumer Financial Protection Bureau"
+    ],
+    "agency_slugs": [
+      "consumer-financial-protection-bureau"
+    ],
+    "cfr_citations": [
+      "12 CFR 1022"
+    ],
+    "cfr_references": [
+      {
+        "title": 12,
+        "part": "1022",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-01-01",
+    "days_until_effective_date": 13,
+    "action": "Final rule; official interpretation.",
+    "dates_text": "This final rule is effective January 1, 2027.",
+    "docket_ids": [],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Banks, banking",
+      "Consumer protection",
+      "Credit unions",
+      "Holding companies",
+      "Privacy",
+      "Reporting and recordkeeping requirements",
+      "Savings associations"
+    ],
+    "abstract": "The Consumer Financial Protection Bureau (Bureau) is issuing this final rule amending an appendix for Regulation V, which implements the Fair Credit Reporting Act (FCRA). The Bureau is required to calculate annually the dollar amount of the maximum allowable charge for disclosures by a consumer reporting agency to a consumer pursuant to section 609 of the FCRA; this final rule establishes the maximum allowable charge for the 2027 calendar year.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25161/fair-credit-reporting-act-disclosures",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25161.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/10/2026-25161.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 51,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-25033",
+    "citation": "91 FR 80909",
+    "publication_date": "2026-12-10",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Nebraska: Approval of State Coal Combustion Residuals Permit Program",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 257"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "257",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-02-08",
+    "days_until_comment_close": 51,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Notice of availability; request for comments.",
+    "dates_text": "Comments due. Comments must be received on or before February 8, 2027. Public hearing: EPA will hold an online public hearing on January 26, 2027. Please refer to the SUPPLEMENTARY INFORMATION section for additional information on the public hearing.",
+    "docket_ids": [
+      "EPA-HQ-OLEM-2026-7624",
+      "FRL-13621-01-OLEM"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "The Environmental Protection Agency (EPA or the Agency) is proposing to approve the Nebraska partial Coal Combustion Residuals (CCR) permit program under the Resource Conservation and Recovery Act (RCRA). After reviewing the CCR permit program application submitted by the Nebraska Department of Water, Energy, and Environment (NDWEE), EPA has preliminarily determined that Nebraska's CCR permit program meets the standard for partial approval under RCRA. If approved, Nebraska's CCR permit program will operate in lieu of the Federal CCR program, with the exception of the specific provisions noted below. EPA is seeking comment on this proposal during a 60-day public comment period and will hold an online public hearing on EPA's preliminary approval of Nebraska's partial CCR permit program.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-10/pdf/2026-25033.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/10/2026-25033.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24998",
+    "citation": "91 FR 80402",
+    "publication_date": "2026-12-09",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Zinpro Corporation, Filing of Food Additive Petition (Animal Use)",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 573"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "573",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Notification of petition.",
+    "dates_text": "The food additive petition was filed on November 12, 2026.",
+    "docket_ids": [
+      "Docket No. FDA-2026-F-14847"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Zinpro Corporation, proposing that we amend our food additive regulations to provide for the safe use of zinc-L- selenomethionine complex as a source of selenium in complete feed for chickens and turkeys.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24998/zinpro-corporation-filing-of-food-additive-petition-animal-use",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24998.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24998.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24984",
+    "citation": "91 FR 80359",
+    "publication_date": "2026-12-09",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Body Temperature Sensing Software",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 880"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "880",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-09",
+    "days_until_effective_date": -10,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 9, 2026. The classification was applicable on December 15, 2023.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-12126"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Medical devices"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the body temperature sensing software into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the body temperature sensing software. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24984/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-body-temperature",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24984.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24984.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "LOW",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24983",
+    "citation": "91 FR 80356",
+    "publication_date": "2026-12-09",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Electromechanical System for Open Microsurgery",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [],
+    "cfr_references": [],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-09",
+    "days_until_effective_date": -10,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 9, 2026. The classification was applicable on April 5, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14474"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Medical devices"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the electromechanical system for open microsurgery into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the electromechanical system for open microsurgery. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24983/medical-devices-general-and-plastic-surgery-devices-classification-of-the-electromechanical-system",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24983.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24983.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24982",
+    "citation": "91 FR 80366",
+    "publication_date": "2026-12-09",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; Orthopedic Devices; Classification of the Limb and Joint Salvage Device With Quaternary Ammonium Compound Coating",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 888"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "888",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-09",
+    "days_until_effective_date": -10,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 9, 2026. The classification was applicable on April 5, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14473"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the limb and joint salvage device with quaternary ammonium compound coating into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the limb and joint salvage device with quaternary ammonium compound coating. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24982/medical-devices-orthopedic-devices-classification-of-the-limb-and-joint-salvage-device-with",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24982.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24982.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24981",
+    "citation": "91 FR 80363",
+    "publication_date": "2026-12-09",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; Ophthalmic Devices; Classification of the Home Monitoring Ophthalmic Imaging Device",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 886"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "886",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-09",
+    "days_until_effective_date": -10,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 9, 2026. The classification was applicable on May 15, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14471"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Medical devices",
+      "Ophthalmic goods and services"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the home monitoring ophthalmic imaging device into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the home monitoring ophthalmic imaging device. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24981.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24981.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "watch",
+    "next_deadline_type": null,
+    "days_until_next_deadline": null,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24980",
+    "citation": "91 FR 80361",
+    "publication_date": "2026-12-09",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Medical Devices; General Hospital and Personal Use Devices; Classification of the Software Device To Aid in the Prediction or Diagnosis of Sepsis",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 880"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "880",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2026-12-09",
+    "days_until_effective_date": -10,
+    "action": "Final amendment; final order.",
+    "dates_text": "This order is effective December 9, 2026. The classification was applicable on April 2, 2024.",
+    "docket_ids": [
+      "Docket No. FDA-2026-N-14476"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [
+      "Medical devices"
+    ],
+    "abstract": "The Food and Drug Administration (FDA) is classifying the software device to aid in the prediction or diagnosis of sepsis into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the software device to aid in the prediction or diagnosis of sepsis. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24980/medical-devices-general-hospital-and-personal-use-devices-classification-of-the-software-device-to",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24980.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24980.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "MEDIUM",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 20,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24976",
+    "citation": "91 FR 80401",
+    "publication_date": "2026-12-09",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Petition for Rulemaking of Matheus Garcia Pereira",
+    "agency_names": [
+      "Federal Trade Commission"
+    ],
+    "agency_slugs": [
+      "federal-trade-commission"
+    ],
+    "cfr_citations": [
+      "16 CFR 1"
+    ],
+    "cfr_references": [
+      {
+        "title": 16,
+        "part": "1",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-08",
+    "days_until_comment_close": 20,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Receipt of petition; request for comment.",
+    "dates_text": "Comments must identify the petition docket number and be filed by January 8, 2027.",
+    "docket_ids": [
+      "File No. R707004"
+    ],
+    "regulation_id_numbers": [],
+    "topics": [],
+    "abstract": "Please take notice that the Federal Trade Commission (\"Commission\") received a petition for rulemaking from Matheus Garcia Pereira and has published that petition online at https:// www.regulations.gov. The Commission invites written comments concerning the petition. Publication of this petition is pursuant to the Commission's Rules of Practice and Procedure and does not affect the legal status of the petition or its final disposition.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24976/petition-for-rulemaking-of-matheus-garcia-pereira",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24976.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24976.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "soon",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 20,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24939",
+    "citation": "91 FR 80368",
+    "publication_date": "2026-12-09",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+    "agency_names": [
+      "Environmental Protection Agency"
+    ],
+    "agency_slugs": [
+      "environmental-protection-agency"
+    ],
+    "cfr_citations": [
+      "40 CFR 84"
+    ],
+    "cfr_references": [
+      {
+        "title": 40,
+        "part": "84",
+        "chapter": null
+      }
+    ],
+    "significant": null,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-01-08",
+    "days_until_effective_date": 20,
+    "action": "Final rule.",
+    "dates_text": "The final rule is effective on January 8, 2027.",
+    "docket_ids": [
+      "EPA-HQ-OAR-2026-2905",
+      "FRL-13327-02-OAR"
+    ],
+    "regulation_id_numbers": [
+      "2060-AX04"
+    ],
+    "topics": [
+      "Administrative practice and procedure",
+      "Air pollution control",
+      "Chemicals",
+      "Environmental protection",
+      "Reporting and recordkeeping requirements"
+    ],
+    "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a hydrofluorocarbon (HFC) or certain substitutes for HFCs. This final rule addresses an administrative petition and input received from industry and other interested parties relevant to the exemption. The EPA did not intend to subject road and intermodal container TRUs to the leak repair requirements and is issuing this final rule to address the applicability of these requirements.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24939.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24939.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "soon",
+    "next_deadline_type": "comment_close",
+    "days_until_next_deadline": 20,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24900",
+    "citation": "91 FR 80401",
+    "publication_date": "2026-12-09",
+    "document_type": "Proposed Rule",
+    "subtype": "",
+    "title": "Substances Generally Recognized as Safe; Extension of Comment Period",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 170",
+      "21 CFR 570"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "170",
+        "chapter": null
+      },
+      {
+        "title": 21,
+        "part": "570",
+        "chapter": null
+      }
+    ],
+    "significant": true,
+    "comment_window_status": "OPEN",
+    "comments_close_on": "2027-01-08",
+    "days_until_comment_close": 20,
+    "effective_on": null,
+    "days_until_effective_date": null,
+    "action": "Proposed rule; extension of comment period.",
+    "dates_text": "FDA is extending the comment period on the proposed rule published August 11, 2026 (91 FR 51834), by 30 days. Either electronic or written comments must be submitted by January 8, 2027.",
+    "docket_ids": [
+      "Docket No. FDA-2025-N-3262"
+    ],
+    "regulation_id_numbers": [
+      "0910-AJ02"
+    ],
+    "topics": [],
+    "abstract": "The Food and Drug Administration (FDA or we) is extending the comment period for the proposed rule titled \"Substances Generally Recognized as Safe\" that appeared in the Federal Register of August 11, 2026. We are taking this action after considering requests for an extension to allow interested parties additional time to submit comments.",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24900/substances-generally-recognized-as-safe-extension-of-comment-period",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24900.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/09/2026-24900.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  },
+  {
+    "compliance_priority": "HIGH",
+    "urgency_tier": "watch",
+    "next_deadline_type": "effective_date",
+    "days_until_next_deadline": 354,
+    "delta_status": "new",
+    "changed_fields": [],
+    "document_number": "2026-24834",
+    "citation": "91 FR 80080",
+    "publication_date": "2026-12-08",
+    "document_type": "Rule",
+    "subtype": "",
+    "title": "Sunlamp Products; Amendment to Performance Standard",
+    "agency_names": [
+      "Health and Human Services Department",
+      "Food and Drug Administration"
+    ],
+    "agency_slugs": [
+      "health-and-human-services-department",
+      "food-and-drug-administration"
+    ],
+    "cfr_citations": [
+      "21 CFR 1002",
+      "21 CFR 1040"
+    ],
+    "cfr_references": [
+      {
+        "title": 21,
+        "part": "1002",
+        "chapter": null
+      },
+      {
+        "title": 21,
+        "part": "1040",
+        "chapter": null
+      }
+    ],
+    "significant": true,
+    "comment_window_status": "NONE",
+    "comments_close_on": null,
+    "days_until_comment_close": null,
+    "effective_on": "2027-12-08",
+    "days_until_effective_date": 354,
+    "action": "Final rule.",
+    "dates_text": "This rule is effective December 8, 2027. The incorporation by reference of certain material listed in this rule is approved by the Director of the Federal Register as of December 8, 2027.",
+    "docket_ids": [
+      "Docket No. FDA-1998-N-0880 (Formerly 1998-N-1170)"
+    ],
+    "regulation_id_numbers": [
+      "0910-AG30"
+    ],
+    "topics": [
+      "Electronic products",
+      "Incorporation by reference",
+      "Labeling",
+      "Lasers",
+      "Medical devices",
+      "Radiation protection",
+      "Reporting and recordkeeping requirements"
+    ],
+    "abstract": "The Food and Drug Administration (FDA, we, or the Agency) is issuing a final rule to amend the electronic product performance standard for sunlamp products and ultraviolet (UV) lamps intended for use in these products. The standard was last substantively amended in 1985, and this action will improve consumer safety by requiring more effective communication about the risks posed by these products. These amendments will also reduce risks to consumers by modernizing technical requirements to reflect current science and by adopting and incorporating by reference standards from the International Electrotechnical Commission (IEC).",
+    "html_url": "https://www.federalregister.gov/documents/2026/12/08/2026-24834/sunlamp-products-amendment-to-performance-standard",
+    "pdf_url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/pdf/2026-24834.pdf",
+    "body_html_url": "https://www.federalregister.gov/documents/full_text/html/2026/12/08/2026-24834.html",
+    "scraped_at": "2026-12-20T03:34:59+00:00"
+  }
+]
