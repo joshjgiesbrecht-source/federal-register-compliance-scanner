@@ -1,8 +1,8 @@
-# US Federal Register Regulatory Compliance & Horizon Scanner (v0.2, hardened)
+# US Federal Register Compliance Monitor
 
-> **Status:** v0.2.0 release candidate (unpublished). Not yet published to Apify Store or GitHub.
+Track new and changed US Federal Register rules, proposed rules, notices and presidential documents for the agencies you care about.
 
-Turns the official public-domain **US Federal Register API v1** (`https://www.federalregister.gov/api/v1/documents.json`, no API key, no login) into a compliance-monitoring workflow: normalized CFR/docket metadata, deadline countdowns, **urgency tiers**, **cross-run delta tracking (new/changed only)**, and **ready-to-use Markdown + Slack Block Kit digests**. Ships with a **stdio MCP server** and **n8n / Make templates** for distribution beyond Apify Store search.
+Turns the official public-domain **US Federal Register API v1** (`https://www.federalregister.gov/api/v1/documents.json`, no API key, no login) into a compliance-monitoring workflow: normalized CFR/docket metadata, deadline countdowns, **urgency tiers**, **cross-run delta tracking (new/changed only)**, and **ready-to-use Markdown + Slack Block Kit digests**. Ships with a **stdio MCP server** and **n8n / Make templates** for use outside the Apify platform.
 
 ## Why it beats calling the raw API
 | Capability | Raw Federal Register API | This actor |
@@ -25,7 +25,7 @@ Only **upcoming** deadlines count (comment close or effective date with days >= 
 - Keyed by `document_number`; fingerprint = SHA-256 of canonical `effective_on`, `comments_close_on`, `significant`, `cfr_references`, `docket_ids`, `action`, `title` (list order ignored).
 - First tracked run emits all as `new`. Later runs emit only `new` and `changed` (with `changed_fields`).
 - `baselineMode: true` (requires `enableDeltaTracking`): seeds/updates state and emits every record as `baseline`, so onboarding doesn't flood alerts.
-- State: local `--state-file` (default `delta_state.json` when delta enabled), or Apify key-value store key `DELTA_STATE` when `APIFY_IS_AT_HOME=1`.
+- State: local `--state-file` (default `delta_state.json` when delta enabled), or, on Apify, the key `DELTA_STATE` in the named key-value store `federal-register-compliance-scanner-state` (a copy is also written to the run's default store).
 - Caveat: urgency/day counters are recomputed each run and are **not** part of the fingerprint, so a deadline merely getting closer does not mark an item `changed`. Use `urgencyTiers` filters for deadline alerts.
 
 ## Input parameters
@@ -87,10 +87,14 @@ python3 -m unittest tests/test_unit.py -v        # offline deterministic
 python3 -m unittest tests/test_smoke_live.py -v  # live API + real MCP subprocess
 ```
 
-## Target buyer, pricing, kill risks
-- **Buyers:** lean GRC/compliance teams (fintech, medtech/pharma, environmental), regulatory law/policy firms tracking comment deadlines, RegTech/AI-agent builders.
-- **WTP proof:** Bloomberg Regology $1,700/user/mo (https://complianceofficer.ai/alternatives/regology); RegWatch from $799/mo (https://www.regwatch.io/blog/best-regulatory-horizon-scanning-tools); ComplianceOfficer.ai $149-298/mo.
-- **Proposed pricing (if approved):** pay-per-event ~$5 / 1,000 emitted records + small run-start fee, or $19-29/mo rental. Apify Store: $0 upfront, 80% creator share.
-- **Kill risk 1 - free API substitution:** reduced by delta state, urgency triage and digests, but power users can still script the free API.
-- **Kill risk 2 - modest organic Apify discovery:** only one dedicated Federal Register actor exists and it has 13 total users (https://apify.com/pink_comic/federal-register-search). MCP + n8n/Make templates are the off-Store channels; their actual traction is unproven.
-- See `STORE_LISTING.md` and `VERIFICATION.md`.
+## Who it's for
+- Compliance and GRC teams at fintech, medtech, pharma and environmental organizations
+- Regulatory attorneys and policy analysts tracking comment deadlines
+- Automation and AI-agent builders (n8n, Make, MCP clients) who need a clean regulatory feed
+
+## Limits
+- Covers US federal documents only.
+- Not legal advice. Always check the linked Federal Register document.
+
+## License
+MIT. See the LICENSE file.

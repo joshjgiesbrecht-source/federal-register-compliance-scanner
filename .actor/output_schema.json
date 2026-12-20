@@ -1,0 +1,31 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Federal Register compliance scanner output",
+  "description": "Compliance records in the default dataset, plus an executive Markdown brief, a Slack Block Kit payload, and a run summary in the default key-value store.",
+  "properties": {
+    "records": {
+      "type": "string",
+      "title": "Compliance records",
+      "description": "Normalized Federal Register records with CFR citations, docket IDs, deadline countdowns, urgency tier, and delta status.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "digestMarkdown": {
+      "type": "string",
+      "title": "Markdown brief (DIGEST_MARKDOWN)",
+      "description": "Executive Markdown compliance brief for this run.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/DIGEST_MARKDOWN"
+    },
+    "slackBlocks": {
+      "type": "string",
+      "title": "Slack Block Kit payload (SLACK_BLOCKS)",
+      "description": "Slack Block Kit JSON ready for an Incoming Webhook.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SLACK_BLOCKS"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary (OUTPUT_SUMMARY)",
+      "description": "Counts by urgency tier, priority, comment window, and delta status.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT_SUMMARY"
+    }
+  }
+}
